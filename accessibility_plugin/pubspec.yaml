@@ -1,0 +1,21 @@
+name: accessibility_plugin
+description: A Flutter package that provides accessibility features including text-to-speech (TTS), haptic feedback, and semantic labels support.
+version: 1.0.0
+homepage: https://github.com/yourusername/accessibility_plugin
+repository: https://github.com/yourusername/accessibility_plugin
+issue_tracker: https://github.com/yourusername/accessibility_plugin/issues
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.2.3
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
